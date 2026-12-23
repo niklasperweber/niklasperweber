@@ -23,6 +23,8 @@ All work samples use synthetic data and are not in production.
 
 Knowledge of ISO/IEC 42001 (AIMS, British Standards Institution certificate), the NIST AI RMF and how they interact with the GDPR (esp. Art. 22).
 
+IAPP AIGP (Artificial Intelligence Governance Professional) candidate, exam planned Q1 2027.
+
 Daily AI practice with Microsoft Copilot, Claude Code, ChatGPT, Gemini, Perplexity, Grok Bot, Langdock and Dust.
 
 ## Links
